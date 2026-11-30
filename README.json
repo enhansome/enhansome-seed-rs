@@ -81,11 +81,11 @@
             "id": 288799056,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T09:00:42Z",
-            "open_issues": 142,
+            "last_commit": "2026-11-30T14:39:39Z",
+            "open_issues": 148,
             "owner": "trunk-rs",
             "repo": "trunk",
-            "stars": 4437,
+            "stars": 4439,
             "topics": [
               "assets",
               "build-tool",
@@ -337,10 +337,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T05:02:23Z",
-            "open_issues": 793,
+            "open_issues": 795,
             "owner": "transact-rs",
             "repo": "sqlx",
-            "stars": 17780,
+            "stars": 17789,
             "topics": [
               "async",
               "await",
@@ -508,7 +508,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:52:50.177Z",
+    "last_updated": "2026-11-30T23:42:45.075Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Seed",
@@ -520,7 +520,7 @@
       "open_issues": 0,
       "owner": "seed-rs",
       "repo": "awesome-seed-rs",
-      "stars": 231,
+      "stars": 232,
       "topics": [
         "awesome",
         "awesome-list",
